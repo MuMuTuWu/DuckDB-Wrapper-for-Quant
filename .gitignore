@@ -1,0 +1,38 @@
+archive/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+.build/
+.eggs/
+.dist/
+
+# VSCode
+.vscode/
+
+# Envs
+.env
+.venv/
+venv/
+ENV/
+
+# Mac / OS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Coverage / test
+htmlcov/
+.coverage*
+.pytest_cache/
+
+# DuckDB temp
+*.duckdb.wal
